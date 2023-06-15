@@ -1,13 +1,13 @@
 # Included Variables
 
 ## Unique game identifier
-|variable|format|units|description|
+|variable|type|format|description|
 |---|---|---|---|
 game|str|-|Consists of home team + guest team + game date. E.g. BONULM2023-06-11|
 ec_game_id|str|-|The easycredit Game ID can be used to get more information about the game at https://www.easycredit-bbl.de/spiele/{Id}
 
 ## Date
-|variable|format|units|description|
+|variable|type|format|description|
 |---|---|---|---|
 date|str|YYYY-MM-DD|The date this game was scheduled|
 datetime|str|YYYY-MM-DDT|The date and time this game was scheduled|
@@ -15,13 +15,13 @@ match-day|num|D|The match day this game was scheduled|
 season|num|YYYY|The season this game was played in|
 
 ## Category Data
-|variable|format|units|description|
+|variable|type|format|description|
 |---|---|---|---|
 |competition|str|BBL or BBL_CUP|The competition this game was played in
 |stage|str|FINALS, GROUP_STAGE, MAIN_ROUND, QUALIFICATION, ROUND_OF_16, ROUND_OF_8, SEMI_FINALS or THIRD_PLACE_GAME|The stage of the given competition
 
 ## General Game Data
-|variable|format|units|description|
+|variable|type|format|description|
 |---|---|---|---|
 |home|str|-|The short handle for the home team E.g. FCB or BER
 |home_streak|char|W or L|The latest streak of the home team. Either Win or Loose
@@ -37,7 +37,7 @@ season|num|YYYY|The season this game was played in|
 |ec_guest_season_id|str|-|Easycredit Id for guest team in this season
 
 ## Referee Information
-|variable|format|units|description|
+|variable|type|format|description|
 |---|---|---|---|
 |ref1|str|-|The first referees name
 |ref1_participations|str|-|The first referees participation count
@@ -59,14 +59,14 @@ season|num|YYYY|The season this game was played in|
 This Information is missing for most observations and might be deleted in upcoming versions.
 
 ## Venue Information
-|variable|format|units|description|
+|variable|type|format|description|
 |---|---|---|---|
 |venue|str|-|The venue this game waas played in
 |capacity|num|-|The capacity of the venue
 |ec_venue_id|str|-|The VenueId by Easycredit
 
 ## Player Information
-|variable|format|units|description|
+|variable|type|format|description|
 |---|---|---|---|
 |player|str|-|The players name 
 |position|str|CENTER, POINT_GUARD, POWER_FORWARD, SHOOTING_GUARD or SMALL_FORWARD|The position this player played in the game
@@ -76,23 +76,23 @@ This Information is missing for most observations and might be deleted in upcomi
 |ec_player_id|str|-|Easycredit Id for this player
 
 ## Player Statistics
-|variable|format|units|description|
+|variable|type|format|description|
 |---|---|---|---|
 |sec|num|-|Seconds played|
 |min|num|-|Minutes played|
 |pts|num|-|Points made|
 |two_pm|num|-|Two pointers made|
 |two_pa|num|-|Two pointers attempted|
-|two_pp|num|%|Two pointers made in percent|
+|two_pp|num|decimal|Two pointers made in percent|
 |three_pm|num|-|Three pointers made|
 |three_pa|num|-|Three pointers attempted|
-|three_pp|num|%|Three pointers made in percent|
+|three_pp|num|decimal|Three pointers made in percent|
 |fgm|num|-|Field Goals made|
 |fga|num|-|Field Goals attempted|
-|fgp|num|%|Field Goals made in percent|
+|fgp|num|decimal|Field Goals made in percent|
 |ftm|num|-|Free Throws made|
 |fta|num|-|Free Throws attempted|
-|ftp|num|%|Free Throws made in percent|
+|ftp|num|decimal|Free Throws made in percent|
 |dr|num|-|Defensive Rebounds|
 |or|num|-|Offensive Rebounds|
 |tr|num|-|Total Rebounds|
@@ -106,7 +106,7 @@ This Information is missing for most observations and might be deleted in upcomi
 |plusminus|num|-|Plus/Minus score|
 
 ## Team Information
-|variable|format|units|description|
+|variable|type|format|description|
 |---|---|---|---|
 |team|str|-|The teams short tame E.g. FCB or BER this player played for
 |ec_team_id|str|-|Easycredits Id for this team over all seasons
