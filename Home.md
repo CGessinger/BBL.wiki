@@ -93,13 +93,13 @@ This Information is missing for most observations and might be deleted in upcomi
 |ftm|num|-|Free Throws made|
 |fta|num|-|Free Throws attempted|
 |ftp|num|decimal|Free Throws made in percent|
-|dr|num|-|Defensive Rebounds|
-|or|num|-|Offensive Rebounds|
-|tr|num|-|Total Rebounds|
-|as|num|-|Assists|
-|st|num|-|Steals|
-|to|num|-|Turnovers|
-|bs|num|-|Blocks|
+|drb|num|-|Defensive Rebounds|
+|orb|num|-|Offensive Rebounds|
+|trb|num|-|Total Rebounds|
+|ast|num|-|Assists|
+|stl|num|-|Steals|
+|tov|num|-|Turnovers|
+|blk|num|-|Blocks|
 |pf|num|-|Personal Fouls committed|
 |fr|num|-|Fouls received|
 |ef|num|-|Efficiency|
@@ -108,6 +108,7 @@ This Information is missing for most observations and might be deleted in upcomi
 ## Team Information
 |variable|type|format|description|
 |---|---|---|---|
-|team|str|-|The teams short tame E.g. FCB or BER this player played for
+|team|str|-|The teams short name E.g. FCB or BER this player played for
 |ec_team_id|str|-|Easycredits Id for this team over all seasons
 |ec_team_season_id|str|-|Easycredits Id for this team in this season
+|opp|str|-|The opponents short name E.g. FCB or BER this player played for
