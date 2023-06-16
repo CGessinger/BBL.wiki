@@ -111,4 +111,4 @@ This Information is missing for most observations and might be deleted in upcomi
 |team|str|-|The teams short name E.g. FCB or BER this player played for
 |ec_team_id|str|-|Easycredits Id for this team over all seasons
 |ec_team_season_id|str|-|Easycredits Id for this team in this season
-|opp|str|-|The opponents short name E.g. FCB or BER this player played for
+|opp|str|-|The opponents short name E.g. FCB or BER this player played against
