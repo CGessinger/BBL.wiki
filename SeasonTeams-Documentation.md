@@ -1,10 +1,11 @@
 ## Unique team identifier
 |variable|type|format|description|
 |---|---|---|---|
-team|str|-|team short name e.g. BER or FCB|
+team|str|-|Teams short name e.g. BER or FCB|
+team_id|num|-|Unique team id across seasons. This id points to ONE entry in Teams.csv
 full_name|str|-|The teams full name|
-season|num|YYYY|the season of this team. This basically means that the team participated in the BBL this given season|
-ec_team_id|str|-|Easycredits unique team id for all seasons|
-season_team_id|str|-|Unique Id for this team in the given season, consisting of `{team}_{season}`. This uniquely identifies the team in a given season across all datasets|
-|ec_season_team_id|str|-|Easycredit Id for this team in this season
-|ec_season_team_id_2|str|-|Easycredit seconds Id for this team in this season. They seem to have used two ids for the same reference in 1997 
+season|num|YYYY|The season of this team. This basically means that the team participated in the BBL this season|
+ec_team_id|str|-|Easycredits unique team id across all seasons|
+season_team_id|num|-|Unique id for this team in this season, consisting of `{TeamId}{Season}` e.g. 11997 is team 1 season 1997. This uniquely identifies the team in a specific season across all datasets|
+|ec_season_team_id|str|-|Easycredit id for this team in this season
+|ec_season_team_id_2|str|-|Easycredit second id for this team in this season. They seem to have used two ids for the same reference in 1997 
